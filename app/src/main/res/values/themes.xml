@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.KabariX" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kbx_emerald</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/kbx_mint_soft</item>
+        <item name="colorOnPrimaryContainer">@color/kbx_emerald_dark</item>
+        <item name="colorSecondary">@color/kbx_amber</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/kbx_amber_soft</item>
+        <item name="android:colorBackground">@color/kbx_bg</item>
+        <item name="colorSurface">@color/kbx_card</item>
+        <item name="colorSurfaceContainerLowest">@color/kbx_card</item>
+        <item name="colorSurfaceContainerLow">@color/kbx_card</item>
+        <item name="colorSurfaceContainer">@color/kbx_card</item>
+        <item name="colorSurfaceContainerHigh">@color/kbx_surface_alt</item>
+        <item name="colorSurfaceVariant">@color/kbx_surface_alt</item>
+        <item name="colorOutline">@color/kbx_stroke</item>
+        <item name="android:statusBarColor">@color/kbx_emerald_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="KbxActiveNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/kbx_mint_soft</item>
+    </style>
+</resources>

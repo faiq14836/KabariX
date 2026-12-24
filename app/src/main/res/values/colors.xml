@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kbx_emerald_dark">#064E3B</color>
+    <color name="kbx_emerald">#0B6E4F</color>
+    <color name="kbx_emerald_light">#10B981</color>
+    <color name="kbx_mint_soft">#D1FAE5</color>
+    <color name="kbx_mint_tint">#ECFDF5</color>
+
+    <color name="kbx_amber">#10B981</color>
+    <color name="kbx_amber_dark">#047857</color>
+    <color name="kbx_amber_soft">#D1FAE5</color>
+
+    <color name="kbx_bg">#F2F8F5</color>
+    <color name="kbx_card">#FFFFFF</color>
+    <color name="kbx_surface_alt">#E8F4EE</color>
+    <color name="kbx_stroke">#CBE3D7</color>
+
+    <color name="kbx_text_primary">#07291E</color>
+    <color name="kbx_text_secondary">#3F6254</color>
+
+    <color name="kbx_danger">#DC2626</color>
+    <color name="kbx_danger_soft">#FEE2E2</color>
+    <color name="kbx_info">#047857</color>
+    <color name="kbx_info_soft">#D1FAE5</color>
+</resources>

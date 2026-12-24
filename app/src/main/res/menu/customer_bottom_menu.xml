@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_cust_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_cust_sell"
+        android:icon="@drawable/ic_pickup"
+        android:title="Sell Scrap" />
+    <item
+        android:id="@+id/nav_cust_pickups"
+        android:icon="@drawable/ic_history"
+        android:title="My Pickups" />
+    <item
+        android:id="@+id/nav_cust_profile"
+        android:icon="@drawable/ic_user"
+        android:title="Profile" />
+</menu>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_ledger"
+            android:icon="@drawable/ic_pickup"
+            android:title="Dispatch Ledger" />
+        <item
+            android:id="@+id/drawer_rates"
+            android:icon="@drawable/ic_history"
+            android:title="Scrap Rates" />
+        <item
+            android:id="@+id/drawer_vouchers"
+            android:icon="@drawable/ic_add"
+            android:title="Vouchers" />
+        <item
+            android:id="@+id/drawer_riders"
+            android:icon="@drawable/ic_user"
+            android:title="Riders &amp; Verification" />
+        <item
+            android:id="@+id/drawer_factories"
+            android:icon="@drawable/ic_location"
+            android:title="Factories &amp; History" />
+        <item
+            android:id="@+id/drawer_users"
+            android:icon="@drawable/ic_user"
+            android:title="Users &amp; Passwords" />
+        <item
+            android:id="@+id/drawer_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Settings" />
+    </group>
+    <item android:title="Session">
+        <menu>
+            <item
+                android:id="@+id/drawer_switch_role"
+                android:icon="@drawable/ic_back"
+                android:title="Switch Role / Logout" />
+        </menu>
+    </item>
+</menu>

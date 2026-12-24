@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_modern">
+
+    <!-- Top Eco Pill -->
+    <TextView
+        android:id="@+id/txtSplashTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="56dp"
+        android:background="@drawable/bg_header_icon_btn"
+        android:letterSpacing="0.08"
+        android:paddingStart="16dp"
+        android:paddingTop="7dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="7dp"
+        android:text="ECO RECYCLING • KARACHI"
+        android:textColor="#D1FAE5"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Center Brand Emblem with Pulsing Halos -->
+    <FrameLayout
+        android:id="@+id/splashLogoWrap"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        app:layout_constraintBottom_toTopOf="@id/txtSplashTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtSplashTag"
+        app:layout_constraintVertical_bias="0.46"
+        app:layout_constraintVertical_chainStyle="packed">
+
+        <View
+            android:id="@+id/viewSplashRingOuter"
+            android:layout_width="176dp"
+            android:layout_height="176dp"
+            android:layout_gravity="center"
+            android:alpha="0.45"
+            android:background="@drawable/bg_splash_ring" />
+
+        <View
+            android:id="@+id/viewSplashRingInner"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:alpha="0.85"
+            android:background="@drawable/bg_splash_ring" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardSplashLogo"
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+            android:layout_gravity="center"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="52dp"
+            app:cardElevation="12dp"
+            app:strokeColor="#6EE7B7"
+            app:strokeWidth="2.5dp">
+
+            <ImageView
+                android:id="@+id/imgSplashRecycle"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_gravity="center"
+                android:contentDescription="KabariX Logo"
+                android:src="@drawable/ic_kabarix_logo"
+                app:tint="@color/kbx_emerald_dark" />
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/txtSplashTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:letterSpacing="0.02"
+        android:text="KabariX"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/txtSplashSub"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/splashLogoWrap" />
+
+    <TextView
+        android:id="@+id/txtSplashSub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Turn Scrap Into Instant Cash"
+        android:textColor="#A7F3D0"
+        android:textSize="14.5sp"
+        app:layout_constraintBottom_toTopOf="@id/splashFooter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtSplashTitle" />
+
+    <!-- Clean Minimal Bottom Progress Footer -->
+    <LinearLayout
+        android:id="@+id/splashFooter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="48dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ProgressBar
+            android:id="@+id/progressSplash"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="5dp"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/bg_splash_progress" />
+
+        <TextView
+            android:id="@+id/txtSplashStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Connecting homes to verified recyclers"
+            android:textColor="#B8EBD6"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
